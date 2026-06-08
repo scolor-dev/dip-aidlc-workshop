@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# 各チームは選んだスタックに合わせて以下に追記してください
+# 例: node_modules/  dist/  .venv/  __pycache__/
